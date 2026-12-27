@@ -1,0 +1,191 @@
+\documentclass[aps,preprint,10pt,onecolumn,tightenlines,notitlepage,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{mathptmx}
+\renewcommand{\ttdefault}{pcr}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Supplement to: One year of water levels foretells the 18.6-year swing of a harbour's tide}, pdfauthor={Old\v{r}ich Dvo\v{r}\'ak}, pdfsubject={Derivation, recipe with signs, tests and tables}, pdfkeywords={ocean tides, nodal modulation, 18.6-year cycle, tide gauges, M2}}
+\newcommand{\M}{\mathrm{M}_2}\newcommand{\Nn}{\mathrm{N}_2}\newcommand{\Sn}{\mathrm{S}_2}\newcommand{\Kn}{\mathrm{K}_2}\newcommand{\Ln}{\mathrm{L}_2}\newcommand{\mun}{\mu_2}\newcommand{\Ko}{\mathrm{K}_1}\newcommand{\Oo}{\mathrm{O}_1}\newcommand{\chisq}{\chi^2}
+\newcommand{\tabfont}{\fontsize{9}{10.8}\selectfont}
+\renewcommand{\thesection}{S\arabic{section}}\renewcommand{\thetable}{S\arabic{table}}\renewcommand{\theequation}{S\arabic{equation}}
+\input{supplement_tables.tex}
+\setlength{\textfloatsep}{8pt plus 3pt}\setlength{\floatsep}{8pt plus 3pt}\setlength{\intextsep}{8pt plus 3pt}\raggedbottom
+\begin{document}
+\title{Supplement to: One year of water levels foretells the 18.6-year swing of a harbour's tide}
+\author{Old\v{r}ich Dvo\v{r}\'ak}\affiliation{Independent researcher}\date{27 December 2026}
+\makeatletter\@booleanfalse\preprintsty@sw\makeatother
+\maketitle
+\makeatletter\@booleantrue\preprintsty@sw\makeatother
+Section and equation numbers without S refer to the paper. Swings are in units of the equilibrium value, $s=0.0373$.
+
+\section{Derivation}
+\textit{Mirror lines.} With $H(z)=z\,h(|z|)$ and $B=d\ln h/d\ln|z|$ at the working point, a small relative change $\varepsilon$ of $z$ gives $\delta H/H=\varepsilon+B\,\mathrm{Re}\,\varepsilon=D\varepsilon+C\varepsilon^*$ with $D=1+B/2$, $C=B/2=D-1$. Its real part is $(1+\mathrm{Re}B)\,\mathrm{Re}\,\varepsilon$, so $E=1+\mathrm{Re}B=2\,\mathrm{Re}D-1$. For $\varepsilon=be^{i\delta t}$ the output is $bDe^{i\delta t}+b^*Ce^{-i\delta t}$; the mirror over the conjugate of the observed line is $q=C/D^*$, whence $D-qD^*=1$ and Eq.~(3). This is exact for the tangent of any smooth map of this kind, with or without drag, if $\M$ and $D$ are not zero and $|q|\ne1$. If $D$, $C$ differ between the beats and the node, Eq.~(3) is an approximation; Sec.~S3 gives its size in channels.
+
+\textit{Drag.} Let a single wave of strength $R$ lose strength as $d\ln R/dx=-g(R)$. A small relative change $a$ then follows $da/dx=-R\,g'(R)\,a$. If the loss rate grows with the strength, $Rg'\ge0$, then $0<E\le1$; a loss that merely depends on the strength is not enough. For square drag $|u|u$ along one axis a very weak line beside a strong one feels, per unit current, 3/2 of the drag of the strong one and makes a mirror line of 1/2.
+
+\textit{Second order.} For $H=z|z|^{E-1}$ and an input $z(1+\sum_k\varepsilon_k)$ with small lines of relative size $\sigma_k$, no two of them at opposite distances from $\M$, the output at the frequency of $\M$ is multiplied by $1-\frac14(1-E^2)\sum_k\sigma_k^2$. Opposite lines add a cross term: for $E=1/2$ and two equal lines of size $\sigma$ at $\pm\delta$ the shift is $-\sigma^2/4$, not $-3\sigma^2/8$. $\Nn$, $\Sn$ and $\Kn$ have no opposite partner among the large lines, and $\Nn$ swings with $\M$ and drops out. When $\M$ grows by the node, $\sigma$ of the solar tide falls in proportion and $\sigma$ of $\Kn$, whose own swing is 28.6 per cent the other way, falls by $1+0.286/0.0373=8.7$ times as much. This adds
+\begin{equation}
+\Delta E=\tfrac12(1-E^2)\Big[\sigma_{\Sn}^2+8.7\,\sigma_{\Kn}^2\Big]=0.82\,(1-E^2)\,\sigma_{\Sn}^2 ,\qquad \sigma_{\Sn}=\frac{|\Sn/\M|}{\mathrm{Re}D},\quad \sigma_{\Kn}=0.272\,\sigma_{\Sn}.
+\end{equation}
+This is an estimate for small lines, not a correction for tides of any size.
+
+\textit{Swing of $\Sn$.} For $H=z/(1+k|z|)$ the elasticity is $E=1/(1+k|z|)$ and a weak line is multiplied by $(1+E)E/2$ of its input. When $\M$ changes by the node, $\Sn$ changes by $-(1-E)(1+2E)/(1+E)$ in units of $s$. This form is a model; Eq.~(3) alone fixes neither the sense nor the size. The forecast that we score adds $T$ of Sec.~S2: at the 75 gauges of Sec.~V its mean goes from $-0.504$ to $-0.470$.
+
+\section{Recipe with signs, and a worked example}
+\textit{Convention.} The height is $\mathrm{Re}\sum c_k e^{iV_k}$ with the tabular equilibrium arguments $V_k$ in Greenwich time, node factors left out, and $c=Ae^{-iG}$. The arguments of $\Ln$ and $\lambda_2$ contain $180^\circ$, that of $\Oo$ contains $+90^\circ$, that of $\Ko$ $-90^\circ$. For $\Kn$, $V_{\M}+V_{\Ko}-V_{\Oo}=V_{\Kn}-180^\circ$: in the tabular convention the line that $\M$, $\Ko$ and $\Oo$ make at the frequency of $\Kn$ has the opposite sign to the one in raw phases. In raw phases without these additions the two surpluses in Eq.~(4) have the same sign, and the astronomical $\Ln$ is negative against $2\M-\Nn$.
+
+\textit{Astronomical part.} Relative potentials: $\M$ 0.90809, $\Nn$ 0.17386, $\Sn$ 0.42248, $\Kn$ 0.11498, $\mun$ 0.02776, $\Ln$ 0.02567. With $R_k=c_k/p_k$ for $\Nn$ and $\Sn$, the response at another frequency is $R(\omega)=R_{\Nn}+(R_{\Sn}-R_{\Nn})(\omega-\omega_{\Nn})/(\omega_{\Sn}-\omega_{\Nn})$; it is interpolated for $\Ln$ and extrapolated for $\mun$. $\Ln$ is multiplied by the year's factor $1-0.0366e^{iN}+0.0047e^{i(2p+N)}-0.2505e^{2ip}-0.1102e^{i(2p-N)}-0.0156e^{i(2p-2N)}$, with $p$ the longitude of the perigee.
+
+\textit{Daily tides.} For $F<0.5$ we add
+\begin{equation}
+T=0.27\,(-\mathrm{Re}\,q)\,\frac4s\Big[0.115\,|\Ko/\M|^2+0.187\,|\Oo/\M|^2\Big].
+\end{equation}
+0.115 and 0.187 are the nodal swings of $\Ko$ and $\Oo$. The factor $0.27=(\omega_{\Ko}/\omega_{\M})^2$ is an \emph{assumption}: it turns heights into streams as in a standing wave. The factor 4 belongs to drag expanded to third order; exact square drag gives 3 for weak daily tides. We kept 0.27 and 4 because the forecasts had been fixed with them. $T$ is below 0.05 at 89 per cent of the 206 gauges, and without it the 58 fixed forecasts score the same ($\chisq$ 67.4 against 67.3). In a single year the amplitudes of $\Ko$ and $\Oo$ are divided by $|f_{\Ko}|$ and $|f_{\Oo}|$, $f_{\Ko}=1+0.1356e^{-iN}-0.0029e^{-2iN}-0.0198e^{iN}$, $f_{\Oo}=1+0.1885e^{iN}-0.0058e^{2iN}$. The term was added after the first test on UHSLC records (Table~III, first row) and before all later ones.
+
+\textit{Example: Eastport, 2022} (file \texttt{examples/eastport\_2022.csv}). $\M$ 261.4 cm, lag $100.1^\circ$; $\Nn$ 53.0, $72.2^\circ$; $\Sn$ 41.6, $139.3^\circ$; $\Ln$ 13.3, $128.9^\circ$; $\mun$ 1.8, $188.6^\circ$; $\Ko$ 17.1; $\Oo$ 13.4. The astronomical $\Ln$ is 4.5 cm at $101.6^\circ$ (year's factor 1.31), the astronomical $\mun$ 10.7 cm at $68.1^\circ$. What remains is 9.5 cm at $141.5^\circ$ and 11.7 cm at $240.6^\circ$. Hence $q_L=-0.175+0.042i$, $q_\mu=-0.282-0.001i$, $q=-0.216+0.026i$, $E=0.646$, $T=0.005$: a swing of $0.65\pm0.07$, or 2.43 per cent. Here $\mun$ is small because its two parts nearly cancel.
+
+\textit{Error of the reading.} For $F<0.5$ the test uses
+\begin{equation}
+\sigma_f=\frac{2}{|1-q|^2}\sqrt{\Big(\frac{0.0267\times0.30\,|\M|}{0.908\sqrt{|\Nn|^2+|\Sn|^2}}\Big)^2+0.02^2}\;,
+\end{equation}
+a nominal error, neither calibrated independently nor the exact gradient for every complex $q$. The user program adds 0.04 in quadrature to $\sigma_f$ (0.15 for $F\ge0.5$); this is not the extra scatter of 0.06 in the scores.
+
+\section{Channels with a known answer}
+Channels closed at the head, quadratic drag with coefficients 0.0015 to 0.005, depth falling towards the head. \textit{Linear problem in the small lines:} 400 channels, 1200 places; $\M$ and one small line with its mirror, coupled to first order, the mirror zero at the mouth. Closed form minus true $E$: median $-0.002$; size 0.031 at the 95th percentile, 0.70 at most. At the 81 places with true $E>1.05$ the 95th percentile is 0.084 and the largest error the same 0.70. The two largest, 0.70 and 0.55, are at places where $\M$ is 0.8 and 1.5~cm; the third is 0.12. The simple form $1+2\,\mathrm{Re}\,q$ has 0.31 and 0.76. This set tests the inversion, not the subtraction of the astronomical tide. \textit{Stepped in time:} 384 channels, three gauges in each, fourteen lines at the mouth with the astronomical $\Ln$ and $\mun$ among them, $\Sn/\M$ from 0.15 to 0.48, daily tides from almost none to dominant; one year with $N=0^\circ$ and one with $180^\circ$. At the mouth $\Ln$ and $\mun$, before their nodal factors, follow the straight line through the responses of $\Nn$ and $\Sn$, as the reading assumes; the runs do not test that assumption. Table~\ref{tab:art} compares the mean of the two one-year forecasts with the swing in the same runs, $[\ln|\M(180^\circ)|-\ln|\M(0^\circ)|]/(2s)$, not with an independent later record. Of 1152 places, 30 in ten channels gave no finite swing, and at ten others the mean $\M$ was 10~cm or less; 1112 remain. We require $|q|<0.85$ and sort by $F$, both as means over the two runs. Scatter is 1.4826 times the median absolute deviation; rank is Spearman's correlation, without the second-order term.
+
+\begin{table}[!htb]
+\caption{Forecast minus true swing in the stepped channels: median, scatter, and size exceeded in 5 per cent of cases, without and with the second-order term. Changing depth includes advection.}
+\label{tab:art}
+\tabfont
+\begin{tabular}{@{}llrcrccrccc@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{as fixed} & \multicolumn{3}{c}{second order} & \\
+Depth & $F$ & Gauges & True swing (90\,\%) & median & scatter & 5\,\% & median & scatter & 5\,\% & Rank\\
+\midrule
+\TabArt
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Strong daily tides}
+$\M$, $\Ko$ and $\Oo$ together make a line at the frequency of $\Kn$. With $x=\Kn-0.272\,\Sn$ and $\gamma=x/(\M\Ko\Oo^*)$ in the convention above,
+\begin{equation}
+T=\mathrm{Re}\,\gamma\;\frac2s\big[0.115\,|\Ko|^2+0.187\,|\Oo|^2\big].
+\end{equation}
+$\gamma$ has the unit of an inverse squared height. This is for mean lines. In a single year the program subtracts $0.272f_{\Kn}\Sn$, $f_{\Kn}=1+0.2980e^{-iN}+0.0324e^{-2iN}-0.0128e^{iN}$, and divides the amplitudes in the bracket by the node factors of Sec.~S2, but not the complex $\Ko$ and $\Oo$ in the denominator of $\gamma$ (function \texttt{forecast} in \texttt{tidelib.py}). For one stream with weak daily tides and square drag the two effects have equal coefficients; for heights and for strong daily tides this is an assumption.
+
+For 121 gauges of UHSLC, NOAA and Rijkswaterstaat, selected by $0.5\le F<6$ in the first year and read here from the medians, part by part, of their complex yearly constants, $\chisq$ is 129 against 320 for the equilibrium value. The three gauges in the Gulf of Tonkin carry 65 per cent of this gain; the other 118 give 113 against 179. That gain hangs on the weights: with the whole error of the forecast set to zero the 118 give 616 against 571. From the first year alone the 121 give 169 against 308, slope 0.68, and the 11 with $F\ge2$ give 38 against 140. We do not find this reliable enough to recommend. In the Gulf, with the lines of TICON-4: Beihai 2.48 foretold, 2.76(7) measured; Dongfang 2.07 and 2.30(6); Haikou 4.47 and 3.06(12). Fig.~2 has 2.21 for Beihai, from the medians of the yearly lines of our own analysis. Feng, Tsimplis and Woodworth (2015) proposed a mechanism for the sense of the effect; Pan and others (2022) noted that $\Kn$ swings too little there. If part of $\Kn$ is the line $x$, a smaller swing of $\Kn$ is likely, though not necessary: at 17 gauges with $T>0.3$ its weighted mean is 25 per cent instead of 28.6, and at 12 of them it is below 28.6. In the stepped channels the form is useful up to $F=2$ and misses by 0.3 to 0.5 in the median beyond (Table~\ref{tab:art}). We offer this section as a suggestion.
+
+\section{One year here or many years elsewhere}
+The rule was fixed in a file with a checksum before any result by distance was looked at; one pooled comparison (all neighbours within 300 km, any length of record) had been seen. Targets: the 206 gauges of the first-year test (the rule names 244; 38 were left out later for their owners' terms, Sec.~IV). Donors: 119 gauges with $F<0.5$, $\M>10$ cm, a long record and an error of the swing below 0.15. For each $d$ the donor is the nearest one farther than $d$, within 1500 km.
+
+\textit{Where program and rule differ.} The rule said ``at least 37 years''. The program asks for 36 years between the centres of the first and the last of the later years; 34 of the 119 donors have fewer than 37 later yearly values. Read by the letter, 37 years from the first centre of the record to the last, the rule admits 122 donors and 186 gauges; the medians are then 0.083 for the neighbour and 0.076 for the local year. The rule also asked for the median and the weighted sum per water. Table~\ref{tab:base} gives the root mean square with equal chains instead; for $d=3$ the median over chains is 0.085 for the neighbour and 0.075 for the local year, and the weighted sum with one mean per chain 135 and 80. With all 244 targets the first line of Table~\ref{tab:base} had 217 gauges, medians 0.089 and 0.075, and the local year closer at 121.
+
+\textit{Limits.} The 184 pairs of target and donor use 97 distinct donors. In only one pair does the donor's last yearly value fall no later than the target's first year, so this is no trial of a choice at the time of installation. Pairs within 3 km are left out: Delaware City has a gauge with a long record at 2.96 km, but is compared with Cape May at 87 km.
+
+\begin{table}[!htb]
+\caption{\label{tab:base}Miss of the neighbour's measured swing (nb) and of the first year on the spot (yr). Median miss, root mean square, root mean square with equal chains, and $\chisq$. The equilibrium value has a median miss of 0.105 for all and 0.358 for the gauges foretold below 0.85.}
+\tabfont
+\begin{tabular}{@{}rlrrrcccccccc@{}}
+\toprule
+$d$ & Foretold & Gauges & Chains & Distance & \multicolumn{2}{c}{median} & \multicolumn{2}{c}{r.m.s.} & \multicolumn{2}{c}{r.m.s., chains} & \multicolumn{2}{c}{$\chisq$}\\
+(km) & & & & (km) & nb & yr & nb & yr & nb & yr & nb & yr\\
+\midrule
+\TabBase
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textit{A split made afterwards.} The distances were on the list of the rule as lower limits only. After its result was known we split the pairs of $d=3$ by distance (Table~\ref{tab:near}). At 3 to 20~km the long record next door had the smaller misses, in every farther class the year on the spot. Beyond 300~km that lead is only 0.002 in the median, and the neighbour was closer at 30 of 57 gauges. The 27 gauges of the first class lie in five chains; 19 are Dutch, and at 6 of the other 8 the neighbour was closer too. The split does not fix a distance at which one should change from one to the other.
+
+\begin{table}[!htb]
+\caption{\label{tab:near}The pairs of $d=3$ by the distance of the nearest long record: miss of the neighbour (nb) and of the first year on the spot (yr), and the number of gauges at which the year on the spot is closer.}
+\tabfont
+\begin{tabular}{@{}rlrrccccr@{}}
+\toprule
+Distance & Foretold & Gauges & Chains & \multicolumn{2}{c}{median} & \multicolumn{2}{c}{r.m.s.} & yr closer\\
+(km) & & & & nb & yr & nb & yr & (gauges)\\
+\midrule
+\TabNear
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Tables behind the tests}
+Tables S4 to S8 give the forecasts in classes, the swings printed by others, the eight ports of Amin, and the German and English gauges of the second analysis one by one.
+
+\begin{table}[!htb]
+\caption{First-year forecasts in classes, 206 gauges: forecasts without and with the second-order term and measured swing, all averaged with weights $1/(\sigma^2+0.06^2)$.}
+\tabfont
+\begin{tabular}{@{}lrccc@{}}
+\toprule
+Foretold & Gauges & forecast & with second order & measured\\
+\midrule
+\TabBins
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htb]
+\caption{Swings printed by Pineau-Guillou, Lazure and W\"oppelmann (2021), Table 1, divided by 3.73 per cent, the forecast from the first year of the record, and the forecast from the lines of the whole record in TICON-4. Key West has $F=0.77$ and is left out of the statistics; the record of Newlyn is left out for its owner's terms.}
+\tabfont
+\begin{tabular}{@{}lccc@{\hspace{2em}}lccc@{}}
+\toprule
+Gauge & printed & first year & whole & Gauge & printed & first year & whole\\
+\midrule
+\TabPrinted
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htb]
+\caption{Amin (1987): swing computed by us from the nodal terms in his Table 2(a), and our forecast from the lines of TICON-4. In-phase part, $\mathrm{Re}[(c_--c_+)/c_{\M}]/s$. His terms for Liverpool were resolved from 18.6 years; the others are his estimates from 2 to 9 years.}
+\tabfont
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Port & Amin 1987 & this work\\
+\midrule
+\TabAmin
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htb]
+\caption{The gauges of the second analysis, read again with our programs (not its original forecasts): German Bight, year 2000 against 2001--2025.}
+\tabfont
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Gauge & foretold & measured\\
+\midrule
+\TabGerman
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htb]
+\caption{The same for English estuaries, first usable year against the later ones, all gauges with at least 12 later years over 18 years or more. The second analysis asked for 19 later years with 85 per cent of the hours; only Keadby and Minsterworth met this.}
+\tabfont
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Gauge & foretold & measured & later years & readings of $q$ agree\\
+\midrule
+\TabEnglish
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage\mbox{}\newpage
+\section{Files}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \texttt{swing\_from\_one\_year.py} and \texttt{tidelib.py}: the program for users; \texttt{examples/}: Eastport 2022, New Haven 2010, Vlissingen 1996
+\item \texttt{yearly\_constants.csv}: complex constants of eleven lines for every gauge and year; \texttt{README.md} lists the 62 gauges left out for their owners' terms, 38 of them from the first-year test
+\item \texttt{sealed\_forecast\_1.tsv}, \texttt{sealed\_forecast\_2.tsv}: the forecasts for 97 gauges as fixed
+\item \texttt{forecasts\_2571.tsv}, \texttt{forecasts\_2571\_flagged.tsv}: forecasts for 2571 entries of TICON-4 at 2189 places, with flags and complex lines
+\item \texttt{artificial\_harbours.csv}, \texttt{channels.csv}: results for the channels
+\item \texttt{printed\_swings.csv}, \texttt{amin\_1987.csv}: values typed from the two papers
+\item \texttt{recompute.py}, \texttt{tables.py}, \texttt{figures.py}: tests, tables and figures from the files above; \texttt{README.md} says what is not recomputed
+\end{itemize}
+
+\end{document}

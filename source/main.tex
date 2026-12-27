@@ -1,0 +1,200 @@
+\documentclass[aps,preprint,11pt,onecolumn,tightenlines,notitlepage,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{mathptmx}
+\renewcommand{\ttdefault}{pcr}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\makeatletter\@booleanfalse\longbibliography@sw\makeatother
+\renewcommand{\bibfont}{\fontsize{8.5}{10}\selectfont}
+\newcommand{\tabfont}{\fontsize{9}{10.8}\selectfont}
+\setlength{\bibsep}{0pt}
+\addtolength{\textheight}{1.85cm}\addtolength{\footskip}{-0.35cm}\addtolength{\topmargin}{-0.75cm}\addtolength{\textwidth}{0.6cm}\addtolength{\oddsidemargin}{-0.3cm}\addtolength{\evensidemargin}{-0.3cm}
+\newcommand{\M}{\mathrm{M}_2}\newcommand{\Nn}{\mathrm{N}_2}\newcommand{\Sn}{\mathrm{S}_2}\newcommand{\Kn}{\mathrm{K}_2}\newcommand{\Ln}{\mathrm{L}_2}\newcommand{\mun}{\mu_2}\newcommand{\Ko}{\mathrm{K}_1}\newcommand{\Oo}{\mathrm{O}_1}
+\newcommand{\chisq}{\chi^2}
+\hypersetup{pdftitle={One year of water levels foretells the 18.6-year swing of a harbour's tide}, pdfauthor={Old\v{r}ich Dvo\v{r}\'ak}, pdfsubject={Nodal modulation of the main lunar tide, estimated from one year of hourly levels and tested on later years}, pdfkeywords={ocean tides, nodal modulation, 18.6-year cycle, tide gauges, M2, tidal friction, shallow-water tides}}
+\begin{document}
+\title{One year of water levels foretells the 18.6-year swing of a harbour's tide}
+\author{Old\v{r}ich Dvo\v{r}\'ak}
+\email{research@oldrich.me}
+\affiliation{Independent researcher}
+\date{27 December 2026}
+\begin{abstract}
+Over 18.6 years, as the tilt of the Moon's orbit changes, the equilibrium amplitude of the main lunar tide $\M$ swings by $\pm3.7$ per cent. This value is commonly used for all places, but tide gauges show, for example, a fifth of it at Hoek van Holland and three times as much at Haikou. We show that where two similar tides a day prevail, much of this difference can be read from one year of hourly water levels. The combined tide beats, within a fortnight through $\Sn$ and within a month through $\Nn$. If the harbour answers these beats as it answers a slow change, they leave mirror lines at the frequencies of the small constituents $\mun$ and $\Ln$. The complex excess of these lines over their astronomical part, compared with the observed $\Sn$ and $\Nn$, gives the part of the swing in step with the equilibrium one; no nodal coefficient is fitted to a harbour. The method extends work of Amin (1987) on eight British ports. We read the first year of 206 records and measured the swing in their later years. The sum of squared misses, weighted with their errors, is 251, against 1400 for the equilibrium value and 1048 for the best single number. With one precision-weighted mean for each of 113 chains of neighbouring gauges it is 112, 227 and 195. The gain comes from harbours with a weak swing; where the forecast lies near the equilibrium value, that value is the better guess. A second analysis with other programs and weights gives 54, 551 and 311 for 39 American gauges. In a retrospective comparison at 184 gauges the first local year had a slightly smaller median error than the nearest long record; in a split made afterwards the long record did better at 3 to 20 km (27 gauges in five chains). A test in English estuaries failed, and where one tide a day dominates the method is not reliable enough to recommend. It foretells an amplitude, not the timing of $\M$ or the date of its maximum, and does not prove a cause. We give a program, flagged forecasts for 2571 tide-gauge entries, and ten forecasts to be tested.
+\end{abstract}
+\makeatletter\@booleanfalse\preprintsty@sw\makeatother
+\maketitle
+\makeatletter\@booleantrue\preprintsty@sw
+\def\section{\@startsection{section}{1}{\z@}{0.45cm \@plus1ex \@minus .2ex}{0.22cm}{\normalfont\small\bfseries}}
+\makeatother
+
+\section{Introduction}
+In 1985 Ku and others showed that $\M$ in the Bay of Fundy and the Gulf of Maine swings by $\pm2.4$ per cent over the 18.6-year cycle of the Moon's node, and not by the $\pm3.7$ per cent of the equilibrium tide~\cite{Ku1985}. One year of hourly levels at Eastport, at the entrance to the Bay, 2022~\cite{NOAAdata}, read as below, gives $\pm2.43$ per cent with an error of 0.25.
+
+The equilibrium $\M$ was smallest at the beginning of 2025 and will be largest in May 2034. Global estimates of the effect use its value~\cite{Haigh2011}. At a harbour that swings by half as much this makes the predicted $\M$ too large by a few centimetres for years, then too small (Table~\ref{tab:cm}). That is little beside a storm surge, but as much as the sea rises in three to nine years at 5~mm a year.
+
+That friction is behind weak swings has long been known. In a flow along one axis a very weak constituent can feel 50 per cent more friction per unit current than the dominant one~\cite{Inoue2007}; the effect was worked out for shelves, channels and estuaries~\cite{Pingree1983,Pingree1987,Kabbaj1980,Cai2018}. Godin listed the small lines that friction makes, among them 2MN$_2$ at the frequency of $\Ln$ and 2MS$_2$ at that of $\mun$~\cite{Godin1986,Godin1994}. Amin found swings below the equilibrium value on the Thames and in western Britain~\cite{Amin1983,Amin1985}. In 1987 he inferred empirical interaction coefficients from such lines at eight ports, interpolated them in frequency, and estimated the nodal terms of $\M$ and $\Sn$, at seven of the ports from two to nine years of levels. With constants from 1974 and 1975 he hindcast the annual mean high water springs of 1941 to 1950 at Avonmouth, better than with equilibrium terms~\cite{Amin1987}. \emph{To estimate the swing from a short record is his idea.} Many later papers measured the swing~\cite{Woodworth2010,Shaw2010,Feng2015,Pan2019,Ray2019,Hagen2021,Pineau2021,Pan2022}. We add a closed form that needs two small lines and their observed parents and no interpolated interaction coefficient, its error in channels with a known answer, and a test on 206 records in which the years read and the years foretold are disjoint.
+
+\begin{table}[b]
+\caption{Contributions to the tide at the next maximum of the equilibrium $\M$, May 2034, at six harbours with weak swings. $\M$: median of the yearly amplitudes. Swings in units of the equilibrium value (3.73 per cent of $\M$, third column); 0.34(11) means $0.34\pm0.11$, one standard error. Foretold: from the first year of the record, with the error of the reading but without the unexplained scatter of 0.06. Measured: from the later years. Last columns: change of the amplitude of $\M$ if the foretold swing replaces the equilibrium value, and of $\M$ and $\Sn$ added in step, as at springs, with the opposite swing foretold for $\Sn$ (Sec.~\ref{sec:failed}). Only the part in step with the equilibrium swing is counted. This is not a forecast of high water.}
+\label{tab:cm}
+\tabfont
+\begin{tabular}{@{}lrrcccrr@{}}
+\toprule
+ & $\M$ & 3.73\,\% & \multicolumn{2}{c}{Swing of $\M$} & Later & \multicolumn{2}{c}{Change (cm)}\\
+Harbour & (cm) & (cm) & foretold & measured & years & $\M$ & $\M+\Sn$\\
+\midrule
+Vlissingen & 175 & 6.5 & 0.50(4) & 0.59(4) & 26 & $-3.3$ & $-4.5$\\
+Delfzijl & 134 & 5.0 & 0.42(3) & 0.34(11) & 53 & $-2.9$ & $-3.9$\\
+Burlington, Delaware River & 101 & 3.8 & 0.27(3) & 0.27(9) & 22 & $-2.7$ & $-3.1$\\
+Xiamen & 184 & 6.9 & 0.69(4) & 0.68(3) & 43 & $-2.1$ & $-3.0$\\
+Bar Harbor & 157 & 5.8 & 0.69(5) & 0.76(3) & 67 & $-1.8$ & $-2.2$\\
+Boston & 137 & 5.1 & 0.69(5) & 0.78(3) & 98 & $-1.6$ & $-1.9$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Why the beats foretell the slow swing}\label{sec:why}
+When the ocean sends a slightly stronger tide than usual, a harbour behind shallow water can receive less than its share of the increase, because the stream loses more to drag. The combined tide becomes stronger and weaker every fortnight, as $\Sn$ runs with $\M$ or against it, and every month through $\Nn$; $\M$ itself changes over 18.6 years with the node. If the harbour's answer does not depend on how slow the change is, the two short beats show within a year what the slow one will do.
+
+Let the ocean send a tide of complex strength $z$ and let the harbour receive $H(z)$. We assume that (A) the answer is smooth, has no memory of earlier weeks, and passes on any delay unchanged, so that $H(z)=z\,h(|z|)$; (B) it is the same for the beats, whose lines lie up to $1.016^\circ$ an hour from $\M$, as for a slow change; (C) nothing else changes. A small relative change $\varepsilon=a+i\varphi$ of the ocean tide, $a$ in strength and $\varphi$ in timing, then arrives as
+\begin{equation}
+a\;\to\;E\,a,\qquad \varphi\;\to\;\varphi-\Gamma a,\qquad E-i\Gamma=1+\frac{d\ln h}{d\ln|z|}.
+\label{eq:EG}
+\end{equation}
+$E$ is the gain for a slow change of strength. A small line at the frequency $\omega+\delta$ beside $\M$ at $\omega$ is a wobble $\varepsilon=b\,e^{i\delta t}$ of strength and timing together. It becomes
+\begin{equation}
+bD\,e^{i\delta t}+b^*(D-1)\,e^{-i\delta t},\qquad D=\tfrac12(1+E-i\Gamma):
+\label{eq:D}
+\end{equation}
+the line itself changes by the factor $D$, and a mirror line appears at $\omega-\delta$. The mirror of $\Nn$ falls on $\Ln$, that of $\Sn$ on $\mun$. With both lines divided by $\M$, the complex ratio $q$ of the mirror line to the conjugate of the observed line gives $D$ and $E$, if $|q|\ne1$:
+\begin{equation}
+q=\frac{D-1}{D^*}\;\Rightarrow\; D=\frac{1+q}{1-|q|^2},\qquad E=\mathrm{Re}\,(2D-1)=\frac{|1+q|^2}{1-|q|^2}.
+\label{eq:E}
+\end{equation}
+The node changes the strength of the ocean tide by $-s\cos N$, $s=0.0373$, where $N$ is the longitude of the node. The harbour sees $-sE\cos N$. We quote swings in units of $s$ and always mean this part, in step with $-\cos N$. The size of $q$ alone is not enough: $q=-1/3$ gives $E=0.5$, but $q=i/3$ gives 1.25.
+
+For a single wave, a loss rate that grows with the strength of the stream gives $E<1$ and a negative real part of $q$; near a node of the tidal wave itself, where two paths cancel, $E$ can exceed 1. But nothing in Eq.~(\ref{eq:E}) says drag, and the assumptions can fail unseen. A feedback with a memory of months acts on the node and not on the beats; the readings of $q$ from the two beats then agree and are wrong. A resonance as sharp as the spacing of $\M$ from its nodal companion, $0.002^\circ$ an hour, would do the same. A response that bends strongly between the lines is taken for a mirror line even without drag. And a gauge that clips crests and troughs shows the same $q$ and the same $E$ without any drag in the sea.
+
+To Eq.~(\ref{eq:E}) we add a small term $T$ for the daily tides $\Ko$ and $\Oo$, which may brake $\M$ too and whose own swings run the other way. It contains an assumed factor (supplement, Sec.~S2), and we added it after a first test on UHSLC records in which the form without it had missed its mark (Table~\ref{tab:failed}); it was fixed before the later tests. For $F=(\Ko+\Oo)/(\M+\Sn)<0.5$ it is mostly below 0.05. The forecasts contain it unless we say otherwise; without it our 206 gauges give 265 instead of 251. A second-order term from the finite size of $\Sn$, $\Delta E\simeq0.82\,(1-E^2)\,|\Sn/\M|^2/(\mathrm{Re}D)^2$, typically 0.01 to 0.08, was found only after the forecasts had been fixed. It is left out unless stated; the tests show both.
+
+\section{Reading one year}\label{sec:read}
+Fit 55 tidal lines, a level and a drift to a year of hourly levels. Write each line as $c=Ae^{-iG}$, with $G$ the lag behind the equilibrium argument (for $\Ln$ that argument contains $180^\circ$). Subtract from $\Ln$ and $\mun$ the astronomical tide: their share in the tidal potential~\cite{Doodson1921,Cartwright1973}, for $\Ln$ with the node and perigee factor of the year, times the response of the harbour, a straight line in frequency through $\Nn$ and $\Sn$. With $u=\M/|\M|$ and $\Delta$ for what remains,
+\begin{equation}
+q_L=-\frac{\Delta\Ln}{\Nn^*u^2},\qquad q_\mu=\frac{\Delta\mun}{\Sn^*u^2},\qquad q=\frac{|\Nn|^2q_L+|\Sn|^2q_\mu}{|\Nn|^2+|\Sn|^2};
+\label{eq:q}
+\end{equation}
+the minus sign comes from the $180^\circ$. Then use Eq.~(\ref{eq:E}). The year-to-year scatter of $\mathrm{Re}\,q$ (1.4826 times the median absolute deviation) has a median of 0.015 over 206 gauges, about 0.03 in swing near $q=0$. The subtraction is uncertain, in part because $\Sn$ includes an atmospheric tide. With a nominal 30 per cent allowance on a reference minor tide and a floor in $q$, the central 90 per cent of our estimated reading errors $\sigma_f$ run from 0.03 to 0.07 in swing. The supplement gives this error, all signs, a worked example and a program that returns the swing and its error from a file of hourly levels.
+
+\textit{Channels with a known answer.} We solved 400 channels, closed at one end, with quadratic drag and lengths of 0.03 to 0.6 wavelengths: $\M$ with each small line and its mirror to first order, no mirror line entering from the sea. At 1200 places we read $q$ as at a gauge. The true $E$ runs from 0.21 to 1.95. The error of Eq.~(\ref{eq:E}) is 0.031 at the 95th percentile and 0.70 at most; the two worst places, 0.70 and 0.55, lie beside a node where $\M$ is below 2~cm, all others are within 0.13. The simple form $1+2\,\mathrm{Re}\,q$ has 0.31 and 0.76. At the 81 places with $E>1.05$ the 95th percentile of Eq.~(\ref{eq:E}) is 0.084. The errors of the two readings mostly cancel, since $\Nn$ lies below $\M$ and its mirror above, $\Sn$ above and its mirror below. This tests Eq.~(\ref{eq:E}), not the subtraction of the astronomical tide. We also simulated two whole years in 384 channels with quadratic drag, half of them with changing depth, and read them with the program for real harbours. Fourteen lines entered, among them $\Ln$ and $\mun$ on the straight line that the reading assumes. Of 1152 places 1112 gave a usable result (supplement, Sec.~S3). At the 645 with $F<0.5$ the mean of two one-year forecasts, at opposite ends of the nodal cycle, minus the swing in the same runs is between $-0.01$ and $-0.02$ in the median, with a scatter of 0.02 to 0.03, and its size exceeds 0.10 in 5 per cent of cases; with the second-order term median and scatter are $-0.002$ and 0.01. River flow, two dimensions and faults of a gauge are not covered.
+
+\section{Tests}\label{sec:tests}
+The measured swing is the coefficient of $-\cos N$ in a robust fit to the logarithm of the yearly amplitude of $\M$, with $\sin N$, a level for each version of the gauge record and a drift, over 37 years and more with a bend; its error $\sigma$ allows for correlated years. By $\chisq$ we mean the sum of squared misses with weights $w=1/(\sigma^2+\sigma_f^2+0.06^2)$, where $\sigma_f$ is the error of the forecast and 0.06 an extra scatter; the rivals are scored with the same weights. It is a measure, not a test with known odds.
+
+\textit{The first year against the later years.} We took $q$ from the first usable year of each record, with at least 80 per cent of the hours, and the swing from at least twelve later years spanning at least 18 years, dropping record versions with fewer than three later years. We kept gauges with $F<0.5$, a median $\M$ above 10~cm, $|q|<0.85$ and $\sigma<0.35$. We then left out the gauges whose owners' terms, as we read them, required special permission, restricted use or redistribution, or required us to send a copy or notice: 38 of 244, namely 20 of the Australian Bureau of Meteorology, 12 of the South African Navy Hydrographic Office, 3 British, 2 of the port department of Western Australia and 1 in Tonga. The terms are the only reason; the effect of the South African gauges was known when we decided. With all 244 the first line of Table~\ref{tab:tests} would read 0.95, 0.63, 279, 1439 and 1126. Leaving them out changes no conclusion, but halves the small lead of one local year over a long record elsewhere (below). There remain 206 gauges, 146 from the archive of the University of Hawaii (UHSLC)~\cite{UHSLC} and 60 from NOAA~\cite{NOAAdata} and Rijkswaterstaat~\cite{RWS}. Table~\ref{tab:tests} and Figs.~\ref{fig:fore}(c) and \ref{fig:years} give the result. The strength of the relation comes from the 73 gauges, in 23 chains, with foretold swings below 0.85. The UHSLC gauges, most of them near 1, have a median miss of 0.086 with the forecast and 0.071 without, but a $\chisq$ of 186 with it and 247 without. Neighbouring gauges are not independent. We therefore average forecast and measurement over each chain of gauges less than 150~km apart with the weights $w$, and weight the chains with $1/(1/\Sigma w+0.06^2)$; the slope is then 0.78. The median miss of the 113 chain means is 0.075 for the forecast and 0.065 for the equilibrium value: in a typical chain the forecast is not better; the gain comes from harbours with a weak swing. A chain need not be one independent water.
+
+\begin{table}[t]
+\caption{Tests for $F<0.5$. Slope: of measured on foretold departures from the equilibrium value, 95 per cent interval from resampled chains; a chain links gauges less than 150 km apart. Lower part: one precision-weighted mean per chain.}
+\label{tab:tests}
+\tabfont
+\begin{tabular}{@{}lrrcrrrr@{}}
+\toprule
+ & & & & & \multicolumn{3}{c}{$\chisq$}\\
+Set & Gauges & Chains & Slope & Rank & forecast & equilibrium & best number\\
+\midrule
+First year, all & 206 & 113 & 0.95 (0.63--0.99) & 0.68 & 251 & 1400 & 1048\\
+\quad foretold below 0.85 & 73 & 23 & 0.98 (0.75--1.01) & 0.86 & 96 & 1263 & 348\\
+\quad with the second-order term & 206 & 113 & 1.10 & 0.67 & 264 & 1400 & 1048\\
+Fixed beforehand, 2 agencies & 58 & 8 & 0.98 (0.93--1.34) & 0.90 & 67 & 1030 & 364\\
+\midrule
+First year, one mean per chain & & 113 & 0.78 (0.52--0.90) & 0.31 & 112 & 227 & 195\\
+\quad foretold below 0.85 & & 23 & 0.88 (0.69--0.97) & 0.40 & 31 & 207 & 57\\
+\quad with the second-order term & & 113 & 0.91 (0.61--1.07) & 0.29 & 104 & 227 & 195\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\includegraphics[width=0.96\textwidth]{figures/fig_foretold.pdf}
+\caption{Swing of $\M$ for $F<0.5$, measured against foretold, in units of the equilibrium value. Solid line: equality; dashed: equilibrium value. (a) 16 swings printed by other authors~\cite{Pineau2021}, forecast from the first year of the record. (b) 58 gauges with forecasts fixed before we measured their swings. (c) 206 gauges, first year against later years; filled: NOAA and Rijkswaterstaat, open: UHSLC. Bars: one standard error.}
+\label{fig:fore}
+\end{figure}
+
+\textit{One year here or many years elsewhere?} By a rule fixed before we looked at distances, we gave each gauge the measured swing of the nearest gauge farther than 3~km with a long record, at least 36 years between the first and the last of its later years; 184 of the 206 have one within 1500~km. The comparison is retrospective: in only one of the 184 pairs had the long record ended by the first local year. The first local year had the smaller error, 0.076 against 0.083 in the median and 0.15 against 0.20 in the root mean square, but was closer at only 93 gauges, about half. For the 69 gauges foretold below 0.85, whose nearest long record is typically 33~km away, the medians are 0.075 and 0.106, and it was closer at 41. The order stays when neighbours nearer than 20, 50, 100 or 300~km are left out. In a split by distance made after this result the long record did better at 3 to 20~km (27 gauges, 19 of them Dutch, in five chains: 0.066 against 0.077, closer at 20), the local year in each farther class, beyond 300~km only just (0.085 against 0.087; supplement, Sec.~S5). This fixes no boundary and says nothing about distances below 3~km. A near neighbour can mislead: Wilmington on the Cape Fear River and Wrightsville Beach on the open coast lie 15~km apart; foretold are 0.50(5) and 0.97(7), measured 0.50(21) and 0.93(3).
+
+\textit{Swings printed by others.} Pineau-Guillou and others~\cite{Pineau2021} printed the swing at 18 gauges on both sides of the North Atlantic, from 72 to 158 years. For the 17 gauges with $F<0.5$ the swings run from 0.21 to 1.10. At the 16 of them that we kept, the first year of our copies of the records foretells them with a rank correlation of 0.96 and a root mean square miss of 0.10 (Fig.~\ref{fig:fore}a), against 0.34 for the equilibrium value and 0.25 for the best single number. From the lines of the whole records, taken from the collection TICON-4 of other authors~\cite{TICON4,Piccioni2019,Haigh2022}, the figures for all 17 are 0.99 and 0.07. The swings that we measured ourselves differ from the printed ones by 0.05. We knew many of these gauges before; this is no blind test. At Amin's eight ports our forecasts from TICON-4 and the terms he printed, seven estimates and at Liverpool a measurement, differ by a root mean square of 0.05. That compares two estimates, not their errors.
+
+\textit{Forecasts fixed beforehand.} For 97 gauges of NOAA and Rijkswaterstaat, more than 5~km from the UHSLC gauges used for the earlier swing test, we fixed forecasts from the lines of TICON-4, which use whole records, in files with checksums, dated only by ourselves. Of these 97 entries, 29 had already contributed to the comparison of the two small lines in Table~\ref{tab:failed}. We measured the swings from the agencies' hourly records afterwards. The 58 gauges that meet the rules lie in eight chains (Table~\ref{tab:tests}, Fig.~\ref{fig:fore}b). The largest miss among them is the river gauge at Jacksonville, 0.53(5) foretold and $-0.08(13)$ measured.
+
+\textit{A second analysis,} with separately written programs, fixed two sets of its own. For eight German gauges~\cite{WSV} the year 2000 gave a mean swing of 1.47 per cent; the years 2001 to 2025 gave 1.52. All eight lie in one shelf sea. For eight gauges in English estuaries~\cite{EA} the test failed. Only two had enough later years: Keadby on the Trent (0.55 foretold, 0.37(19) measured) and Minsterworth on the Severn (2.8 and $-0.1(18)$), where the tide itself drifts by 16 per cent in ten years and the two readings of $q$ disagree. The same analysis read 39 American gauges, 37 of them among our 206, first year against later years, with weights $1/(\sigma^2+0.06^2)$ from its own fits; the sum is 54, against 551 and 311.
+
+\begin{figure}[t]
+\includegraphics[width=0.88\textwidth]{figures/fig_years.pdf}
+\caption{Yearly log amplitude of $\M$ less the fitted level and slow drift, multiplied by 100 (approximately per cent), with the equilibrium curve and the foretold one. At Boston and Delfzijl the forecast uses only the shaded first year. At Beihai, where the daily tide dominates, it uses the medians of the yearly lines of the whole record (supplement, Sec.~S4).}
+\label{fig:years}
+\end{figure}
+
+\section{What failed and what is not shown}\label{sec:failed}
+Table~\ref{tab:failed} lists the points that were fixed beforehand and missed. In addition, a scatter of about 0.06 of the equilibrium swing, 0.2 per cent of the tide, is left unexplained: without this extra error $\chisq$ is 381 for the 206 gauges. The second-order term, which the channels demand, helps the UHSLC gauges ($\chisq$ from 186 to 171) and harms the others (from 64 to 93). The largest miss among the 206 is at Padang, Indonesia: 1.00(5) foretold, 1.90(31) measured.
+
+\begin{table}[h]
+\caption{Points fixed beforehand that failed or stayed undecided. The first row uses TICON-4 input and weights $1/(\sigma^2+0.06^2)$; slopes for $\Sn$ have a free intercept. At the 102 gauges $\chisq$ for $\Sn$ missed its target too (123, against 72 for zero swing and 71 for the best constant). $^\dagger$As opened, with gauges that were left out later for their owners' terms (Sec.~\ref{sec:tests}): 16, 5 and 7. Without them the first row reads 117, against 122 for the best number and 141 for the equilibrium value, the others 0.21 and 0.31(15). All three count as missed.}
+\label{tab:failed}
+\tabfont
+\begin{tabular}{@{}p{9.3cm}p{2.7cm}p{4.2cm}@{}}
+\toprule
+Point & Asked & Found\\
+\midrule
+First form, without $T$, 82 UHSLC gauges$^\dagger$: $\chisq$ below best number & below 147 & 149 (equilibrium: 166)\\
+Correlation of $\mathrm{Re}\,q_L$ and $\mathrm{Re}\,q_\mu$ at 406 TICON-4 entries & above 0.8 & 0.47 (of ranks: 0.84)\\
+Slope of the swing of $\Sn$ on its forecast, 53 gauges & 0.5 to 1.5 & 1.46(22); 1.52 with the first 39\\
+Swing of the timing where 0.6 or less is foretold, 29 gauges & 0.85 to 1.15 & 0.851; 0.847 with the first 25\\
+Strong daily tide: rank correlation of $T$ and swing minus $E$, 51 gauges$^\dagger$ & above 0.25 & 0.16\\
+Strong daily tide: slope of the swing of $\Sn$, 102 gauges$^\dagger$ & 0.4 to 1.6 & 0.32(14)\\
+English estuaries: sum of squares below the equilibrium value's & below 1.6 & 8.5, from Minsterworth\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textit{Only an amplitude is foretold.} Equation~(\ref{eq:EG}) leaves the nodal change of the timing nearly as it is, 4.4 minutes. That holds in the median where swings are small (0.96 of the equilibrium value at 73 gauges), but on the Dutch coast the timing falls to 0.84, and the part of the timing that Eq.~(\ref{eq:EG}) does foretell, $\Gamma$, shows a rank correlation of 0.53 at our 73 gauges and of 0.01 at the 39 of the second analysis. Nor do we foretell the date of the local maximum: at Delfzijl the measured swing has 0.34 in step with the equilibrium one and 0.16 a quarter cycle away. \textit{The solar tide} swings against $\M$ on some coasts~\cite{Woodworth2010,Feng2015}. A model of drag gives this sense, Eq.~(\ref{eq:E}) alone does not (supplement, Sec.~S1). At 75 gauges with $E<0.85$, median $\Sn$ above 5~cm and an error of its swing below 0.6, its weighted mean swing is $-0.58(2)$ where the model with $T$ foretells $-0.47$, without $T$ $-0.50$: right in sense, too small in size. \textit{Strong daily tides} are outside the claim; there the form is not reliable enough to recommend. Feng and others~\cite{Feng2015} proposed that interaction with $\Ko$ and $\Oo$ amplifies the swing of $\M$ in the Gulf of Tonkin. A reading of its size from $\Kn$ comes near the measured swing at two of three gauges there; elsewhere its gain hangs on the weights (supplement, Sec.~S4). \textit{The cause} is not shown. At 34 gauges we also tried the entire first-year forecast of the nearest gauge 3 to 60~km away with similar $\M$ (log amplitudes within 0.15, lags within $10^\circ$). With the neighbour's reading error in both weights, $\chisq$ is 47 for its forecast and 45 for the local one. This cannot exclude shared instrument effects.
+
+\section{Use and forecasts}\label{sec:use}
+\begin{figure}[t]
+\includegraphics[width=0.88\textwidth]{figures/fig_map.pdf}
+\caption{Foretold swing of $\M$ from the lines of TICON-4: 2546 of the 2571 entries, 25 lie beyond the latitudes shown. Red: smaller swing; blue: larger swing, mostly by strong daily tides, where the size is not reliable.}
+\label{fig:map}
+\end{figure}
+
+Use the reading where $F<0.5$ and the foretold swing is below 0.85; the typical miss is 0.08. Between 0.85 and 1.1 keep the equilibrium value: at 132 gauges its median miss is 0.062, that of the forecast 0.084. A long record in the same water is worth a look too; in our split it did better at 3 to 20~km, at few and mostly Dutch gauges. Do not use the reading where $F\ge0.5$, where $q_L$ and $q_\mu$ differ by more than 0.15 and by more than $0.3|q|$ (17 of the 206 gauges do), where $|q|>0.85$ or $\M<10$~cm, or in rivers whose flow or bed changes. Whoever corrects a tide table must first undo the correction contained in its reference year.
+
+Figure~\ref{fig:map} and a table in the supplement, with flags for rivers, strong daily tides and swings near 1, give the foretold swing for 2571 entries of TICON-4 at 2189 places; some gauges appear under several agencies. Rounded to two decimals, 979 forecasts are below 0.85 and 435 below 0.60, including entries outside the recommended domain. Table~\ref{tab:ten} lists ten gauges whose public hourly records began between 2006 and 2012. These forecasts rest on the lines of the whole record in TICON-4, not on one year. Five of the records passed 19 years from their start in 2025 or 2026, so the swing there may be measurable already; our own copies of these records are too short or missing. The other five need years still to come. We found no printed swing for the ten, but did not search for each. One gauge outside its limits is no surprise. Three or more outside, or a mean of the ten above 0.85 (0.69 is foretold), would fail our proposed ten-gauge check. If drag is the cause, deepening a channel should bring the swing nearer to the equilibrium value, and the first year after the work should show it in $\Ln$ and $\mun$; this is a hypothesis.
+
+\begin{table}[h]
+\caption{Ten forecasts from the whole records in TICON-4. Second column: year in which the record, counted from its start whatever its gaps, reaches 19 years; $^*$ passed or passing by the end of 2026. Limits: tabulated forecast $\pm$ twice the combined error (tabulated reading error, 0.06 for the unexplained scatter, 0.06 for the future measurement).}
+\label{tab:ten}
+\tabfont
+\begin{tabular}{@{}lccc@{\hspace{1.6em}}lccc@{}}
+\toprule
+Gauge & 19 years in & Swing & Limits & Gauge & 19 years in & Swing & Limits\\
+\midrule
+Moulmein, Myanmar (river) & 2025$^*$ & 0.55 & 0.37--0.73 & Ringaskiddy, Ireland & 2030 & 0.73 & 0.53--0.93\\
+Chittagong, Bangladesh & 2026$^*$ & 0.64 & 0.45--0.83 & Port Oriel, Ireland & 2026$^*$ & 0.74 & 0.54--0.94\\
+Bangor, Maine (river) & 2031 & 0.65 & 0.45--0.85 & Dublin Port, Ireland & 2026$^*$ & 0.75 & 0.55--0.95\\
+Beaufort, South Carolina & 2026$^*$ & 0.66 & 0.46--0.86 & Dunmore East, Ireland & 2031 & 0.76 & 0.56--0.96\\
+Puerto Madryn, Argentina & 2029 & 0.68 & 0.48--0.88 & Platform D15, North Sea & 2028 & 0.76 & 0.56--0.96\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Data and code}
+Hourly levels are public~\cite{UHSLC,NOAAdata,RWS,WSV,EA}. The supplement contains the complex yearly constants we derived from them, the fixed forecasts, the results for the channels, the program that recomputes our tests from these tables, and the program for users, with Eastport, New Haven and Vlissingen as examples. Its README lists the gauges left out and their owners' terms. Not recomputed there are the harmonic analysis of the raw levels, the channels, the second analysis and the first openings in Table~\ref{tab:failed}.
+
+\textit{Acknowledgements.} We thank the University of Hawaii Sea Level Center and the agencies whose gauges it archives; NOAA's National Ocean Service; Rijkswaterstaat; the Wasserstra{\ss}en- und Schifffahrtsverwaltung des Bundes; and the authors of TICON-4 and GESLA. Contains Environment Agency information \copyright\ Environment Agency and database right, licensed under the Open Government Licence v3.0. Made with Natural Earth.
+
+\textit{AI-use statement.} Large language models were used in deriving and checking the results, in the computations and in drafting the text; the author directed the work and takes full responsibility for its content.
+
+\clearpage
+\bibliography{refs}
+\end{document}

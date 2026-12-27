@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "One year of water levels foretells the 18.6-year swing of a harbour’s tide"
+type: dataset
+authors:
+  - family-names: "Dvořák"
+    given-names: "Oldřich"
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0009-7912-296X"
+abstract: "How will a harbour’s tide change over the next 18.6 years? One year of hourly water levels often tells it, above all where the swing is weak. We tried it at 206 tide gauges."
+keywords:
+  - "ocean tides"
+  - "nodal modulation"
+  - "18.6-year lunar cycle"
+  - "tide gauges"
+  - "M2 tide"
+  - "tidal prediction"
+  - "sea level"
+version: "1"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25684811"
+license: "CC-BY-4.0"
+url: "https://doi.org/10.5281/zenodo.25684811"
+repository-code: "https://github.com/oldrich-research/tide-nodal-swing"
+preferred-citation:
+  type: generic
+  title: "One year of water levels foretells the 18.6-year swing of a harbour’s tide"
+  authors:
+    - family-names: "Dvořák"
+      given-names: "Oldřich"
+  year: 2026
+  month: 12
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25684811"
+  url: "https://doi.org/10.5281/zenodo.25684811"

@@ -1,0 +1,327 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (-1) disabled
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{30}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Ku}\ \emph {et~al.}(1985)\citenamefont {Ku},
+  \citenamefont {Greenberg}, \citenamefont {Garrett},\ and\ \citenamefont
+  {Dobson}}]{Ku1985}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.-F.}\ \bibnamefont
+  {Ku}}, \bibinfo {author} {\bibfnamefont {D.~A.}\ \bibnamefont {Greenberg}},
+  \bibinfo {author} {\bibfnamefont {C.~J.~R.}\ \bibnamefont {Garrett}},\ and\
+  \bibinfo {author} {\bibfnamefont {F.~W.}\ \bibnamefont {Dobson}},\ }\href
+  {https://doi.org/10.1126/science.230.4721.69} {\bibfield  {journal} {\bibinfo
+   {journal} {Science}\ }\textbf {\bibinfo {volume} {230}},\ \bibinfo {pages}
+  {69} (\bibinfo {year} {1985})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{NOAA Center for Operational Oceanographic Products
+  and Services}}()}]{NOAAdata}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{NOAA Center for
+  Operational Oceanographic Products and Services}}},\ }\href@noop {} {\bibinfo
+  {title} {Hourly heights}},\ \bibinfo {howpublished}
+  {\url{https://api.tidesandcurrents.noaa.gov}},\ \bibinfo {note} {read 27
+  December 2026}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Haigh}\ \emph {et~al.}(2011)\citenamefont {Haigh},
+  \citenamefont {Eliot},\ and\ \citenamefont {Pattiaratchi}}]{Haigh2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.~D.}\ \bibnamefont
+  {Haigh}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Eliot}},\ and\
+  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Pattiaratchi}},\ }\href
+  {https://doi.org/10.1029/2010JC006645} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Geophys. Res.}\ }\textbf {\bibinfo {volume} {116}},\ \bibinfo
+  {pages} {C06025} (\bibinfo {year} {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Inoue}\ and\ \citenamefont
+  {Garrett}(2007)}]{Inoue2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Inoue}}\ and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Garrett}},\ }\href {https://doi.org/10.1175/JPO2999.1} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Phys. Oceanogr.}\ }\textbf {\bibinfo {volume}
+  {37}},\ \bibinfo {pages} {593} (\bibinfo {year} {2007})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Pingree}(1983)}]{Pingree1983}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~D.}\ \bibnamefont
+  {Pingree}},\ }\href {https://doi.org/10.1016/0198-0149(83)90049-3} {\bibfield
+   {journal} {\bibinfo  {journal} {Deep-Sea Res.}\ }\textbf {\bibinfo {volume}
+  {30}},\ \bibinfo {pages} {929} (\bibinfo {year} {1983})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Pingree}\ and\ \citenamefont
+  {Griffiths}(1987)}]{Pingree1987}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~D.}\ \bibnamefont
+  {Pingree}}\ and\ \bibinfo {author} {\bibfnamefont {D.~K.}\ \bibnamefont
+  {Griffiths}},\ }\href {https://doi.org/10.1016/0278-4343(87)90084-7}
+  {\bibfield  {journal} {\bibinfo  {journal} {Cont. Shelf Res.}\ }\textbf
+  {\bibinfo {volume} {7}},\ \bibinfo {pages} {1181} (\bibinfo {year}
+  {1987})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kabbaj}\ and\ \citenamefont
+  {Le~Provost}(1980)}]{Kabbaj1980}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Kabbaj}}\ and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Le~Provost}},\ }\href {https://doi.org/10.1111/j.2153-3490.1980.tb00942.x}
+  {\bibfield  {journal} {\bibinfo  {journal} {Tellus}\ }\textbf {\bibinfo
+  {volume} {32}},\ \bibinfo {pages} {143} (\bibinfo {year} {1980})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Cai}\ \emph {et~al.}(2018)\citenamefont {Cai},
+  \citenamefont {Toffolon}, \citenamefont {Savenije}, \citenamefont {Yang},\
+  and\ \citenamefont {Garel}}]{Cai2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Cai}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Toffolon}},
+  \bibinfo {author} {\bibfnamefont {H.~H.~G.}\ \bibnamefont {Savenije}},
+  \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont {Yang}},\ and\ \bibinfo
+  {author} {\bibfnamefont {E.}~\bibnamefont {Garel}},\ }\href
+  {https://doi.org/10.5194/os-14-769-2018} {\bibfield  {journal} {\bibinfo
+  {journal} {Ocean Sci.}\ }\textbf {\bibinfo {volume} {14}},\ \bibinfo {pages}
+  {769} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Godin}(1986)}]{Godin1986}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Godin}},\ }\href
+  {https://journals.lib.unb.ca/index.php/ihr/article/view/23428} {\bibfield
+  {journal} {\bibinfo  {journal} {Int. Hydrogr. Rev.}\ }\textbf {\bibinfo
+  {volume} {63}} (\bibinfo {year} {1986})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Godin}(1994)}]{Godin1994}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Godin}},\ }\href
+  {https://journals.lib.unb.ca/index.php/ihr/article/view/23211} {\bibfield
+  {journal} {\bibinfo  {journal} {Int. Hydrogr. Rev.}\ }\textbf {\bibinfo
+  {volume} {71}} (\bibinfo {year} {1994})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Amin}(1983)}]{Amin1983}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Amin}},\ }\href {https://doi.org/10.1111/j.1365-246X.1983.tb03334.x}
+  {\bibfield  {journal} {\bibinfo  {journal} {Geophys. J. R. Astron. Soc.}\
+  }\textbf {\bibinfo {volume} {73}},\ \bibinfo {pages} {587} (\bibinfo {year}
+  {1983})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Amin}(1985)}]{Amin1985}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Amin}},\ }\href {https://doi.org/10.1111/j.1365-246X.1985.tb05138.x}
+  {\bibfield  {journal} {\bibinfo  {journal} {Geophys. J. R. Astron. Soc.}\
+  }\textbf {\bibinfo {volume} {82}},\ \bibinfo {pages} {279} (\bibinfo {year}
+  {1985})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Amin}(1987)}]{Amin1987}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Amin}},\ }\href
+  {https://journals.lib.unb.ca/index.php/ihr/article/view/23396} {\bibfield
+  {journal} {\bibinfo  {journal} {Int. Hydrogr. Rev.}\ }\textbf {\bibinfo
+  {volume} {64}} (\bibinfo {year} {1987})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Woodworth}(2010)}]{Woodworth2010}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~L.}\ \bibnamefont
+  {Woodworth}},\ }\href {https://doi.org/10.1016/j.csr.2010.07.002} {\bibfield
+  {journal} {\bibinfo  {journal} {Cont. Shelf Res.}\ }\textbf {\bibinfo
+  {volume} {30}},\ \bibinfo {pages} {1680} (\bibinfo {year}
+  {2010})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Shaw}\ and\ \citenamefont
+  {Tsimplis}(2010)}]{Shaw2010}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~G.~P.}\
+  \bibnamefont {Shaw}}\ and\ \bibinfo {author} {\bibfnamefont {M.~N.}\
+  \bibnamefont {Tsimplis}},\ }\href {https://doi.org/10.1016/j.csr.2009.10.006}
+  {\bibfield  {journal} {\bibinfo  {journal} {Cont. Shelf Res.}\ }\textbf
+  {\bibinfo {volume} {30}},\ \bibinfo {pages} {138} (\bibinfo {year}
+  {2010})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Feng}\ \emph {et~al.}(2015)\citenamefont {Feng},
+  \citenamefont {Tsimplis},\ and\ \citenamefont {Woodworth}}]{Feng2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {X.}~\bibnamefont
+  {Feng}}, \bibinfo {author} {\bibfnamefont {M.~N.}\ \bibnamefont {Tsimplis}},\
+  and\ \bibinfo {author} {\bibfnamefont {P.~L.}\ \bibnamefont {Woodworth}},\
+  }\href {https://doi.org/10.1002/2014JC010312} {\bibfield  {journal} {\bibinfo
+   {journal} {J. Geophys. Res. Oceans}\ }\textbf {\bibinfo {volume} {120}},\
+  \bibinfo {pages} {1215} (\bibinfo {year} {2015})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Pan}\ \emph {et~al.}(2019)\citenamefont {Pan},
+  \citenamefont {Zheng},\ and\ \citenamefont {Lv}}]{Pan2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Pan}}, \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont {Zheng}},\ and\
+  \bibinfo {author} {\bibfnamefont {X.}~\bibnamefont {Lv}},\ }\href
+  {https://doi.org/10.1016/j.csr.2019.07.007} {\bibfield  {journal} {\bibinfo
+  {journal} {Cont. Shelf Res.}\ }\textbf {\bibinfo {volume} {186}},\ \bibinfo
+  {pages} {13} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ray}\ and\ \citenamefont {Talke}(2019)}]{Ray2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~D.}\ \bibnamefont
+  {Ray}}\ and\ \bibinfo {author} {\bibfnamefont {S.~A.}\ \bibnamefont
+  {Talke}},\ }\href {https://doi.org/10.1029/2019JC015277} {\bibfield
+  {journal} {\bibinfo  {journal} {J. Geophys. Res. Oceans}\ }\textbf {\bibinfo
+  {volume} {124}},\ \bibinfo {pages} {7046} (\bibinfo {year}
+  {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hagen}\ \emph {et~al.}(2021)\citenamefont {Hagen},
+  \citenamefont {Pl{\"u}{\ss}}, \citenamefont {J{\"a}nicke}, \citenamefont
+  {Freund}, \citenamefont {Jensen},\ and\ \citenamefont
+  {K{\"o}sters}}]{Hagen2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Hagen}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Pl{\"u}{\ss}}},
+  \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {J{\"a}nicke}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Freund}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Jensen}},\ and\ \bibinfo {author}
+  {\bibfnamefont {F.}~\bibnamefont {K{\"o}sters}},\ }\href
+  {https://doi.org/10.1029/2020JC016364} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Geophys. Res. Oceans}\ }\textbf {\bibinfo {volume} {126}},\
+  \bibinfo {pages} {e2020JC016364} (\bibinfo {year} {2021})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Pineau-Guillou}\ \emph {et~al.}(2021)\citenamefont
+  {Pineau-Guillou}, \citenamefont {Lazure},\ and\ \citenamefont
+  {W{\"o}ppelmann}}]{Pineau2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Pineau-Guillou}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Lazure}},\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {W{\"o}ppelmann}},\ }\href {https://doi.org/10.5194/os-17-17-2021} {\bibfield
+   {journal} {\bibinfo  {journal} {Ocean Sci.}\ }\textbf {\bibinfo {volume}
+  {17}},\ \bibinfo {pages} {17} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Pan}\ \emph {et~al.}(2022)\citenamefont {Pan},
+  \citenamefont {Devlin}, \citenamefont {Xu}, \citenamefont {Lv},\ and\
+  \citenamefont {Wei}}]{Pan2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Pan}}, \bibinfo {author} {\bibfnamefont {A.~T.}\ \bibnamefont {Devlin}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Xu}}, \bibinfo {author}
+  {\bibfnamefont {X.}~\bibnamefont {Lv}},\ and\ \bibinfo {author}
+  {\bibfnamefont {Z.}~\bibnamefont {Wei}},\ }\href
+  {https://doi.org/10.3390/rs14153672} {\bibfield  {journal} {\bibinfo
+  {journal} {Remote Sens.}\ }\textbf {\bibinfo {volume} {14}},\ \bibinfo
+  {pages} {3672} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Doodson}(1921)}]{Doodson1921}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~T.}\ \bibnamefont
+  {Doodson}},\ }\href {https://doi.org/10.1098/rspa.1921.0088} {\bibfield
+  {journal} {\bibinfo  {journal} {Proc. R. Soc. London A}\ }\textbf {\bibinfo
+  {volume} {100}},\ \bibinfo {pages} {305} (\bibinfo {year}
+  {1921})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cartwright}\ and\ \citenamefont
+  {Edden}(1973)}]{Cartwright1973}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~E.}\ \bibnamefont
+  {Cartwright}}\ and\ \bibinfo {author} {\bibfnamefont {A.~C.}\ \bibnamefont
+  {Edden}},\ }\href {https://doi.org/10.1111/j.1365-246X.1973.tb03420.x}
+  {\bibfield  {journal} {\bibinfo  {journal} {Geophys. J. R. Astron. Soc.}\
+  }\textbf {\bibinfo {volume} {33}},\ \bibinfo {pages} {253} (\bibinfo {year}
+  {1973})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Caldwell}\ \emph {et~al.}(2015)\citenamefont
+  {Caldwell}, \citenamefont {Merrifield},\ and\ \citenamefont
+  {Thompson}}]{UHSLC}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~C.}\ \bibnamefont
+  {Caldwell}}, \bibinfo {author} {\bibfnamefont {M.~A.}\ \bibnamefont
+  {Merrifield}},\ and\ \bibinfo {author} {\bibfnamefont {P.~R.}\ \bibnamefont
+  {Thompson}},\ }\href {https://doi.org/10.7289/V5V40S7W} {\bibinfo {title}
+  {Sea level measured by tide gauges from global oceans --- the {Joint Archive
+  for Sea Level} holdings ({NCEI} accession 0019568), version 5.5}},\ \bibinfo
+  {howpublished} {NOAA National Centers for Environmental Information}
+  (\bibinfo {year} {2015})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Rijkswaterstaat}}()}]{RWS}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Rijkswaterstaat}}},\
+  }\href@noop {} {\bibinfo {title} {Water levels}},\ \bibinfo {howpublished}
+  {\url{https://ddapi20-waterwebservices.rijkswaterstaat.nl}},\ \bibinfo {note}
+  {read 27 December 2026}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hart-Davis}\ \emph {et~al.}(2025)\citenamefont
+  {Hart-Davis}, \citenamefont {Dettmering},\ and\ \citenamefont
+  {Seitz}}]{TICON4}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Hart-Davis}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Dettmering}},\ and\ \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Seitz}},\ }\href {https://doi.org/10.17882/109129} {\bibinfo {title}
+  {{TICON-4}: tidal constants based on {GESLA-4} sea-level records}},\ \bibinfo
+  {howpublished} {SEANOE} (\bibinfo {year} {2025})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Piccioni}\ \emph {et~al.}(2019)\citenamefont
+  {Piccioni}, \citenamefont {Dettmering}, \citenamefont {Bosch},\ and\
+  \citenamefont {Seitz}}]{Piccioni2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Piccioni}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Dettmering}}, \bibinfo {author} {\bibfnamefont {W.}~\bibnamefont {Bosch}},\
+  and\ \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont {Seitz}},\ }\href
+  {https://doi.org/10.1002/gdj3.72} {\bibfield  {journal} {\bibinfo  {journal}
+  {Geosci. Data J.}\ }\textbf {\bibinfo {volume} {6}},\ \bibinfo {pages} {97}
+  (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Haigh}\ \emph {et~al.}(2022)\citenamefont {Haigh},
+  \citenamefont {Marcos}, \citenamefont {Talke}, \citenamefont {Woodworth},
+  \citenamefont {Hunter}, \citenamefont {Hague}, \citenamefont {Arns},
+  \citenamefont {Bradshaw},\ and\ \citenamefont {Thompson}}]{Haigh2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.~D.}\ \bibnamefont
+  {Haigh}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Marcos}},
+  \bibinfo {author} {\bibfnamefont {S.~A.}\ \bibnamefont {Talke}}, \bibinfo
+  {author} {\bibfnamefont {P.~L.}\ \bibnamefont {Woodworth}}, \bibinfo {author}
+  {\bibfnamefont {J.~R.}\ \bibnamefont {Hunter}}, \bibinfo {author}
+  {\bibfnamefont {B.~S.}\ \bibnamefont {Hague}}, \bibinfo {author}
+  {\bibfnamefont {A.}~\bibnamefont {Arns}}, \bibinfo {author} {\bibfnamefont
+  {E.}~\bibnamefont {Bradshaw}},\ and\ \bibinfo {author} {\bibfnamefont
+  {P.}~\bibnamefont {Thompson}},\ }\href {https://doi.org/10.1002/gdj3.174}
+  {\bibfield  {journal} {\bibinfo  {journal} {Geosci. Data J.}\ }\textbf
+  {\bibinfo {volume} {10}},\ \bibinfo {pages} {293} (\bibinfo {year}
+  {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Wasserstra{\ss}en- und Schifffahrtsverwaltung des
+  Bundes}}()}]{WSV}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Wasserstra{\ss}en- und
+  Schifffahrtsverwaltung des Bundes}}},\ }\href@noop {} {\bibinfo {title}
+  {{PEGELONLINE}}},\ \bibinfo {howpublished}
+  {\url{https://www.pegelonline.wsv.de}},\ \bibinfo {note} {read 27 December
+  2026}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Environment Agency}}()}]{EA}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Environment
+  Agency}}},\ }\href@noop {} {\bibinfo {title} {{Hydrology API}}},\ \bibinfo
+  {howpublished} {\url{https://environment.data.gov.uk/hydrology}},\ \bibinfo
+  {note} {read 27 December 2026}\BibitemShut {NoStop}%
+\end{thebibliography}%

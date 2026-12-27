@@ -1,0 +1,8 @@
+# Rule for the test "one year here against a long record elsewhere" - frozen before the result by distance was looked at
+2026-12-27. Seen before: one pooled comparison, nearest usable gauge (13 years and more) between 3 and 300 km: weighted sum 422 for the neighbour's swing, 198 for the first-year forecast, 171 gauges; median miss 0.083 and 0.076. Nothing by distance, nothing with a limit on the length of the neighbour's record.
+**Targets:** the 244 gauges of the first-year test (F < 0.5, M2 > 10 cm, |q| < 0.85, error of the measured swing < 0.35); measured swing from the years after the first.
+**Donors:** any other gauge of the three archives with F < 0.5, M2 > 10 cm, a record spanning at least 37 years (two nodal cycles) and an error of its swing < 0.15. The donor's measured swing is the rival forecast.
+**Distance:** for each d in 3, 20, 50, 100, 300 km take the nearest donor farther than d; it must lie within 1,500 km, else the target drops out of BOTH sides for that d.
+**Scores, same targets for both sides:** weighted sum of squares, weights 1/(error of target^2 + 0.06^2 + error of the forecast^2), the forecast's error being ferr or the donor's; median absolute miss; both also with one vote per water (150 km chains). Reported for all targets and for those foretold below 0.85 by the first year.
+**Verdict:** "better from d on" = the smallest d from which, for this and all larger d, the first-year forecast wins on the median miss AND on an unweighted root mean square, for all targets. If it wins nowhere, that is said in the paper.
+No other donor rule will be tried; whatever comes out is printed.
