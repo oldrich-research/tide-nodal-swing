@@ -1,0 +1,29 @@
+Sun Dec 27 03:54:07 UTC 2026
+PEGELONLINE, ten fixed WSV sites get.py not Cuxhaven (UH). Independent hourly analysis; TICON overlap possible, no TICON for prediction.
+First usable calendar year from 2000, >=85% good hours (2000-05 search); usable >=19 later such years through 2025, no clipping based on results.
+Hourly on-hour UTC W from ZRXP cm excluding missing or outside 0-1200 cm. Annual simultaneous harmonic LS. Forecast unit's weak version (.27) from first year only; primary all F<.5 M2>10 |q|<.85; also unit consistency subset. Log amplitude LS intercept trend cos and sin node; signed ratio -cos/.0373. Forecast good vs unity if lower unweighted SSE; place resolution requires beating sample mean as well; no fitting. Negative control sine amplitude should not track same prediction. Show raw station failures. No claims of independent seas. Transfer sides: Dutch targets Delfzijl & Huibertgat, German forecasts Knock & Borkum respectively. 
+Sun Dec 27 03:53:54 UTC 2026
+site year n M2cm F ReQL ReQMU absdiff ReQ ImQ E P
+0 2000 8741 111.595683 0.105268 -0.398828 -0.434582 0.039617 -0.42405 -0.067405 0.412268 0.429787 BORKUM FISCHERBALJE
+1 2000 8741 133.561404 0.090589 -0.458061 -0.50468 0.048058 -0.490732 -0.08594 0.354803 0.369463 KNOCK
+2 2000 8741 145.318369 0.085147 -0.474969 -0.517072 0.046566 -0.504724 -0.090702 0.343983 0.35725 EMDEN NEUE SEESCHLEUSE
+3 2000 8688 111.817606 0.10319 -0.404781 -0.41504 0.036153 -0.412164 -0.060991 0.422641 0.439248 NORDERNEY RIFFGAT
+4 2000 8783 111.355487 0.104931 -0.387777 -0.415812 0.040092 -0.407841 -0.058115 0.426394 0.443451 HELGOLAND BINNENHAFEN
+5 2000 8783 162.216318 0.076473 -0.440529 -0.486653 0.046405 -0.473255 -0.100098 0.375295 0.385631 HUSUM
+6 2000 8783 81.481945 0.128887 -0.401469 -0.536838 0.14085 -0.49332 -0.059322 0.345556 0.376917 LIST AUF SYLT
+7 2000 8783 169.890338 0.071725 -0.468256 -0.507633 0.042553 -0.496547 -0.084556 0.349213 0.358667 BHV ALTER LEUCHTTURM
+8 missing BRUNSBÜTTEL MPM
+9 missing HAMBURG ST. PAULI
+8/9 begin 2018/2026, no 19 yr data
+e76c06de8fca63942a1e4b3f9dc5e8cc251d8fefef677efed0880b7e491a3caf  get.py
+d286b8d9371c35e6cd0c7e6e5730861fc9f10dd0e462d14bbcb8afe8503007e7  fit.py
+cd3ce628da44014bbaa2442e5a6c66c71e328b97b3abeaf4aec07d5a4014d3c4  de0_2000_2000.zip
+717b8d1d7f5a02c2aed32e3ffc3b4fe927c5989a55e50e61ba1197bd76397b3a  de1_2000_2000.zip
+10e57d6383262a21a09f7a5d2bb56a452546f83513776e9f1a90d87656ee1d5c  de2_2000_2000.zip
+bbbfe3d59971ee006663ee81cab6a87c6fca1366ea4bdedca565ed34ea319c2e  de3_2000_2000.zip
+bcfc106eaebabef75105d51679b2b7e43eb03354f684e7a2311b118cb462dbda  de4_2000_2000.zip
+33fb53178aa28ffee9f55038a077d945d30a024b612b540162ee8fd82d5b993e  de5_2000_2000.zip
+5a16341e3ae4d7ca7859a1856b31aadc6b6dfc6ef01ed66eeabc80f5a1a701e0  de6_2000_2000.zip
+0273ceeeb9abb788f3bac350761505650aea0f8b1626d076a9c7df4de06c6920  de7_2000_2000.zip
+c4c9bd432693bc80830afd9440c919b3b6793a64bddcc5e90cfa780f6f431350  de8_2000_2000.zip
+b80bbe6dfbfa96b544c01f8688c6c3de551f176ba9d65bb747a69d86a51adbd0  de9_2000_2000.zip

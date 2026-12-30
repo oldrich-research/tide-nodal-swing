@@ -1,0 +1,121 @@
+{
+ "first year, F < 0.5": {
+  "gauges": 206,
+  "forecast": 250.65299193299154,
+  "equilibrium": 1399.757393970061,
+  "best": 1048.1910115174444
+ },
+ "the same, only where the two readings of q agree": {
+  "gauges": 189,
+  "forecast": 235.90388979751407,
+  "equilibrium": 1291.2167593242373,
+  "best": 962.8338687483506
+ },
+ "first year, F < 0.5, first pass (factor of the year for L2 only)": {
+  "gauges": 205,
+  "forecast": 255.0837531972826,
+  "equilibrium": 1396.6317490552012,
+  "best": 1040.8652515111562
+ },
+ "first year, F from 0.5 to 6": {
+  "gauges": 121,
+  "forecast": 169.41559205155744,
+  "equilibrium": 307.8761357449991,
+  "best": 303.19515818708214
+ },
+ "the same, first pass": {
+  "gauges": 122,
+  "forecast": 334.2319052967212,
+  "equilibrium": 311.8121653002896,
+  "best": 306.27654768560507
+ },
+ "F from 0.5 to 6, lines of all years, without the Gulf of Tonkin": {
+  "gauges": 118,
+  "forecast": 112.64962660951633,
+  "equilibrium": 179.00293454257903,
+  "best": 178.98054890067397
+ },
+ "the same, 0.04 S2 added to x": {
+  "gauges": 118,
+  "forecast": 94.78202326274868,
+  "equilibrium": 179.00293454257903,
+  "best": 178.98054890067397
+ },
+ "fixed forecasts, data as first read": {
+  "gauges": 58,
+  "slope_free_intercept": 1.0502616784430439,
+  "N2_gauges": 44,
+  "N2_slope": 1.5759954348002774,
+  "N2_gauges_limits_on_S2": 53,
+  "N2_slope_limits_on_S2": 1.5797397239823112,
+  "strong_daily_tide_gauges": 18,
+  "slope_of_swing_minus_E_on_daily_term": 1.4115788781149714,
+  "the_same_at_the_gauges_of_the_first_opening": 1.0411534778093094,
+  "S2_gauges_E_below_085": 41,
+  "S2_mean": -0.7981970712855528,
+  "S2_mean_error": 0.030064317913069103,
+  "S2_foretold": -0.5973687080701124
+ },
+ "fixed forecasts, all missing data": {
+  "gauges": 66,
+  "slope_free_intercept": 1.1379377341472205,
+  "N2_gauges": 53,
+  "N2_slope": 1.4003815790042482,
+  "N2_gauges_limits_on_S2": 60,
+  "N2_slope_limits_on_S2": 1.412046788446718,
+  "strong_daily_tide_gauges": 18,
+  "slope_of_swing_minus_E_on_daily_term": 1.416316322348937,
+  "the_same_at_the_gauges_of_the_first_opening": 1.0488953922044226,
+  "S2_gauges_E_below_085": 46,
+  "S2_mean": -0.7852934291211712,
+  "S2_mean_error": 0.02760885835866531,
+  "S2_foretold": -0.5914331548870411
+ },
+ "fixed forecasts, marked for use": {
+  "all": 68,
+  "with_limit_015": 67
+ },
+ "fixed forecasts, limit 0.15, data as first read": {
+  "gauges": 57,
+  "forecast": 67.2810020754262,
+  "equilibrium": 983.4672433110262,
+  "best": 350.95657733296133
+ },
+ "fixed forecasts, limit 0.15, all missing data": {
+  "gauges": 65,
+  "forecast": 75.6311772874996,
+  "equilibrium": 1297.5885293605825,
+  "best": 460.6832869088296
+ },
+ "windows laid out anew": {
+  "gauges_with_new_windows": 52,
+  "first_year": {
+   "gauges": 215,
+   "forecast": 271.60150326178535,
+   "equilibrium": 1737.7694910725068,
+   "best": 1258.85515374132
+  },
+  "fixed_forecasts": {
+   "gauges": 66,
+   "forecast": 76.74401367959149,
+   "equilibrium": 1358.5647219754262,
+   "best": 479.4724122871035
+  },
+  "nearest_long_record": {
+   "n": 193,
+   "miss_year": 0.07504759255614557,
+   "miss_near": 0.07379885612534332,
+   "rms_year": 0.14723096994263737,
+   "rms_near": 0.18854616845251757,
+   "year_closer": 97
+  },
+  "the_same_by_the_letter_of_the_rule": {
+   "n": 195,
+   "miss_year": 0.07504759255614557,
+   "miss_near": 0.07237868577292506,
+   "rms_year": 0.14666177117593537,
+   "rms_near": 0.18527586941675542,
+   "year_closer": 96
+  }
+ }
+}

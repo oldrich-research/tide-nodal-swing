@@ -16,11 +16,11 @@ keywords:
   - "M2 tide"
   - "tidal prediction"
   - "sea level"
-version: "1"
-date-released: "2026-12-27"
-doi: "10.5281/zenodo.25684811"
+version: "2"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25759197"
 license: "CC-BY-4.0"
-url: "https://doi.org/10.5281/zenodo.25684811"
+url: "https://doi.org/10.5281/zenodo.25759197"
 repository-code: "https://github.com/oldrich-research/tide-nodal-swing"
 preferred-citation:
   type: generic
@@ -32,5 +32,5 @@ preferred-citation:
   month: 12
   publisher:
     name: "Zenodo"
-  doi: "10.5281/zenodo.25684811"
-  url: "https://doi.org/10.5281/zenodo.25684811"
+  doi: "10.5281/zenodo.25759197"
+  url: "https://doi.org/10.5281/zenodo.25759197"

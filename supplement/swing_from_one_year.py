@@ -2,6 +2,8 @@
 
 usage: python swing_from_one_year.py FILE.csv [unit]
 FILE.csv: two columns, time in UTC (2019-01-01 00:00 or ISO form) and height; other lines are skipped. unit: cm (default), m, mm, ft.
+Lags: c = A exp(-iG) with the solar hour angle counted from midnight, not from noon. The lags of K1, O1 and all other lines with an odd number of
+cycles a day therefore differ by 180 degrees from those of NOAA and TICON-4. The swing does not depend on it.
 Needs numpy only. We use the first 366 days at most. Finite readings must span at least 330 days and occupy at least 80 % of the hourly slots in that span (up to 365 days).
 """
 import sys, datetime as dt, numpy as np

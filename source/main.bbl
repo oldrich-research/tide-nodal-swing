@@ -67,7 +67,7 @@
   \bibfield  {author} {\bibinfo {author} {\bibnamefont {{NOAA Center for
   Operational Oceanographic Products and Services}}},\ }\href@noop {} {\bibinfo
   {title} {Hourly heights}},\ \bibinfo {howpublished}
-  {\url{https://api.tidesandcurrents.noaa.gov}},\ \bibinfo {note} {read 27
+  {\url{https://api.tidesandcurrents.noaa.gov}},\ \bibinfo {note} {read 27--28
   December 2026}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Haigh}\ \emph {et~al.}(2011)\citenamefont {Haigh},
   \citenamefont {Eliot},\ and\ \citenamefont {Pattiaratchi}}]{Haigh2011}%
@@ -271,7 +271,7 @@
   \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Rijkswaterstaat}}},\
   }\href@noop {} {\bibinfo {title} {Water levels}},\ \bibinfo {howpublished}
   {\url{https://ddapi20-waterwebservices.rijkswaterstaat.nl}},\ \bibinfo {note}
-  {read 27 December 2026}\BibitemShut {NoStop}%
+  {read 27--28 December 2026}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Hart-Davis}\ \emph {et~al.}(2025)\citenamefont
   {Hart-Davis}, \citenamefont {Dettmering},\ and\ \citenamefont
   {Seitz}}]{TICON4}%

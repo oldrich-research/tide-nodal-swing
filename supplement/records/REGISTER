@@ -1,0 +1,4 @@
+PEGELONLINE, ten fixed WSV sites get.py not Cuxhaven (UH). Independent hourly analysis; TICON overlap possible, no TICON for prediction.
+First usable calendar year from 2000, >=85% good hours (2000-05 search); usable >=19 later such years through 2025, no clipping based on results.
+Hourly on-hour UTC W from ZRXP cm excluding missing or outside 0-1200 cm. Annual simultaneous harmonic LS. Forecast unit's weak version (.27) from first year only; primary all F<.5 M2>10 |q|<.85; also unit consistency subset. Log amplitude LS intercept trend cos and sin node; signed ratio -cos/.0373. Forecast good vs unity if lower unweighted SSE; place resolution requires beating sample mean as well; no fitting. Negative control sine amplitude should not track same prediction. Show raw station failures. No claims of independent seas. Transfer sides: Dutch targets Delfzijl & Huibertgat, German forecasts Knock & Borkum respectively. 
+Sun Dec 27 03:53:54 UTC 2026
